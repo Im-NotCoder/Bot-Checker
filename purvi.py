@@ -24,7 +24,7 @@ OWNER_ID = int(os.getenv("OWNER_ID", "7473021518"))
 BOT_LIST = [
     "SonaliMusicBot",
     "PurviSongRobot",
-    "PurviAiBot",
+    "PurviChatsBot",
     "StringFatherRobot",
     "BiolinkCleanerBot",
     "PurviReactionBot",
