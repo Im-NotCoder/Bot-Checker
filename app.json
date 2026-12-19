@@ -1,5 +1,5 @@
 {
-  "name": "Purvi Bot",
+  "name": "Purvi Bots",
   "description": "Telegram Bot Alive Checker",
   "keywords": [
     "telegram",
@@ -11,7 +11,6 @@
     "python",
     "bot-status"
   ],
-  "stack": "heroku-24",
   "buildpacks": [
     {
       "url": "heroku/python"
